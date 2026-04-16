@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Casino</title>
+    <meta name="description" content="Casino Projekt für die Schule">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Willkommen im Casino</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Start</a>
+        <a href="spiele.html">Spiele</a>
+        <a href="konto.html">Konto</a>
+        <a href="registrierung.html">Registrierung</a>
+        <a href="medien.html">Medien</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+
+    <main>
+        <h2>Registrierung</h2>
+        
+        <form action="https://gibm.becknet.ch/formular/formular.php" method="post">
+            
+            <fieldset>
+                <legend>Persönliche Daten</legend>
+                
+                <label for="username">Benutzername:</label>
+                <input type="text" id="username" name="username" minlength="3" maxlength="20" placeholder="gamblerpro67" autofocus required>
+                <br><br>
+
+                <label for="email">E-Mail:</label>
+                <input type="email" id="email" name="email" placeholder="beispiel@email.ch" required>
+                <br><br>
+
+                <label for="password">Passwort:</label>
+                <input type="password" id="password" name="password" minlength="8" required>
+                <br><br>
+
+                <label for="vorname">Vorname:</label>
+                <input type="text" id="vorname" name="vorname" required>
+                <br><br>
+
+                <label for="nachname">Nachname:</label>
+                <input type="text" id="nachname" name="nachname" required>
+                <br><br>
+
+                <label for="geburtsdatum">Geburtsdatum:</label>
+                <input type="date" id="geburtsdatum" name="geburtsdatum" min="1900-01-01" max="2008-03-13" required>
+                <br><br>
+
+                <label for="handy">Handy:</label>
+                <input type="tel" id="handy" name="handy">
+                <br><br>
+
+                <label for="alter">Alter bestätigen:</label>
+                <input type="number" id="alter" name="alter" value="18" readonly > 
+                <input type="checkbox" id="bestätigung" name="bestätigung" value="bestätigung">
+                <label for="bestätigung">Ich bestätige, dass ich mindestens 18 Jahre alt bin*</label>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Spielerprofil</legend>
+                <label for="kuerzel">Dein Spieler-Kürzel (3 Grossbuchstaben):</label>
+                <input type="text" id="kuerzel" name="kuerzel" pattern="[A-Z]{3}" title="Bitte genau 3 Grossbuchstaben eingeben" size="3" maxlength="3" required>
+                <br><br>
+
+                <label for="startpunkte">Startpunkte:</label>
+                <input type="number" id="startpunkte" name="startpunkte" value="1000" disabled>
+                <br><br>
+
+                <strong>Geschlecht:</strong><br>
+                <input type="radio" id="maennlich" name="geschlecht" value="maennlich" required>
+                <label for="maennlich">Männlich</label>
+                
+                <input type="radio" id="weiblich" name="geschlecht" value="weiblich">
+                <label for="weiblich">Weiblich</label>
+                
+                <input type="radio" id="divers" name="geschlecht" value="divers">
+                <label for="divers">Divers</label>
+                <br><br>
+
+                <label for="land">Land:</label>
+                <select id="land" name="land" required>
+                    <option value="">-Bitte wählen-</option>
+                    <option value="al">Albanien</option>
+                    <option value="ad">Andorra</option>
+                    <option value="be">Belgien</option>
+                    <option value="ba">Bosnien und Herzegowina</option>
+                    <option value="bg">Bulgarien</option>
+                    <option value="dk">Dänemark</option>
+                    <option value="de">Deutschland</option>
+                    <option value="ee">Estland</option>
+                    <option value="fi">Finnland</option>
+                    <option value="fr">Frankreich</option>
+                    <option value="gr">Griechenland</option>
+                    <option value="ie">Irland</option>
+                    <option value="is">Island</option>
+                    <option value="it">Italien</option>
+                    <option value="xk">Kosovo</option>
+                    <option value="hr">Kroatien</option>
+                    <option value="lv">Lettland</option>
+                    <option value="li">Liechtenstein</option>
+                    <option value="lt">Litauen</option>
+                    <option value="lu">Luxemburg</option>
+                    <option value="mt">Malta</option>
+                    <option value="md">Moldau</option>
+                    <option value="mc">Monaco</option>
+                    <option value="me">Montenegro</option>
+                    <option value="nl">Niederlande</option>
+                    <option value="mk">Nordmazedonien</option>
+                    <option value="no">Norwegen</option>
+                    <option value="at">Österreich</option>
+                    <option value="pl">Polen</option>
+                    <option value="pt">Portugal</option>
+                    <option value="ro">Rumänien</option>
+                    <option value="ru">Russland</option>
+                    <option value="sm">San Marino</option>
+                    <option value="se">Schweden</option>
+                    <option value="ch">Schweiz</option>
+                    <option value="rs">Serbien</option>
+                    <option value="sk">Slowakei</option>
+                    <option value="si">Slowenien</option>
+                    <option value="es">Spanien</option>
+                    <option value="cz">Tschechien</option>
+                    <option value="ua">Ukraine</option>
+                    <option value="hu">Ungarn</option>
+                    <option value="va">Vatikanstadt</option>
+                    <option value="gb">Vereinigtes Königreich</option>
+                    <option value="by">Weissrussland</option>
+                    <option value="cy">Zypern</option>
+                </select>
+                <br><br>
+
+                <label for="bio">Über mich:</label><br>
+                <textarea id="bio" name="bio" rows="3" cols="40" maxlength="150" placeholder="Erzähl etwas über dich"></textarea>
+                <br><br>
+
+                <label for="twitch">Dein Twitch-Kanal (optional):</label>
+                <input type="url" id="twitch" name="twitch" placeholder="https://www.twitch.tv/dein_name" pattern="https://.*twitch\.tv/.*" title="Die URL muss 'twitch.tv' enthalten">
+                <br><br>
+
+                <input type="checkbox" id="interesse-turniere" name="interesse" value="turniere">
+                <label for="interesse-turniere">Turniere</label><br>
+                
+                <input type="checkbox" id="interesse-newsletter" name="interesse" value="newsletter">
+                <label for="interesse-newsletter">Newsletter</label>
+                <br><br>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Registrieren</button>
+            
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Casino Projekt</p>
+    </footer>
+
+</body>
+</html>
